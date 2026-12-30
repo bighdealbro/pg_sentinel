@@ -7,7 +7,24 @@ authors = [
     { name = "Bighnesh Prasanna Rath", email = "2405871@kiit.ac.in" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi>=0.170.4",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.8",
+    "langchain-openai>=1.8.11",
+    "langgraph>=1.3.6",
+    "langgraph-checkpoint-sqlite>=3.2.0",
+    "psycopg2-binary>=2.9.13",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.5",
+    "requests>=2.34.2",
+    "streamlit>=1.69.0",
+    "tavily-python>=0.8.5",
+    "uvicorn>=0.58.0",
+]
 
 [project.scripts]
 pg-sentinel = "pg_sentinel:main"
