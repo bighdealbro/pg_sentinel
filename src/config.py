@@ -30,7 +30,7 @@ class Settings(BaseSettings):
         default=SecretStr(""),
         validation_alias=AliasChoices("GEMINI_API_KEY", "GOOGLE_API_KEY"),
     )
-    llm_model: str = "gemini-3.6-flash"
+    llm_model: str = "gemini-3.8-flash"
     embedding_model: str = "gemini-embedding-2"
     embedding_dimensions: int = Field(default=768, ge=128, le=3072)
 
