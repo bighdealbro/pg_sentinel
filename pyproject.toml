@@ -1,0 +1,17 @@
+[project]
+name = "pg-sentinel"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Bighnesh Prasanna Rath", email = "2405871@kiit.ac.in" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+pg-sentinel = "pg_sentinel:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
